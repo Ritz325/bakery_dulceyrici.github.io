@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página bakery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Animación de fundido para los mensajes */
+        .thought-bubble p {
+            animation: fadeIn 1s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Estilos responsivos para móviles */
+        @media screen and (max-width: 768px) {
+            /* Ajustar títulos */
+            h1 {
+                font-size: 1.8em !important;
+                padding: 10px !important;
+            }
+            
+            h2 {
+                font-size: 1.4em !important;
+            }
+            
+            /* Hero section */
+            .hero-section {
+                padding: 15px !important;
+            }
+            
+            .hero-section p {
+                font-size: 0.95em !important;
+                line-height: 1.5 !important;
+            }
+            
+            /* Navegación */
+            .nav-bar {
+                flex-wrap: wrap !important;
+                padding: 8px !important;
+            }
+            
+            .nav-bar a {
+                font-size: 0.85em !important;
+                padding: 8px 12px !important;
+                margin: 3px !important;
+            }
+            
+            /* Sección del chef */
+            .chef-section {
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+            
+            .chef-image {
+                max-width: 80% !important;
+                margin-bottom: 20px !important;
+            }
+            
+            .thought-bubble {
+                position: relative !important;
+                max-width: 90% !important;
+                margin: 0 auto !important;
+            }
+            
+            .thought-bubble p {
+                font-size: 0.9em !important;
+                line-height: 1.4 !important;
+                padding: 15px !important;
+            }
+            
+            /* Carrusel */
+            .carousel-container {
+                max-width: 100% !important;
+            }
+            
+            .carousel-slide img {
+                max-height: 300px !important;
+                object-fit: cover !important;
+            }
+            
+            .carousel-btn {
+                width: 35px !important;
+                height: 35px !important;
+                font-size: 1.2em !important;
+            }
+            
+            .slide-caption {
+                font-size: 0.9em !important;
+                padding: 8px !important;
+            }
+            
+            .slider-dots {
+                margin-top: 15px !important;
+            }
+            
+            .dot {
+                width: 10px !important;
+                height: 10px !important;
+            }
+            
+            /* Contenedor principal */
+            .content-container {
+                padding: 10px !important;
+            }
+        }
+
+        /* Para pantallas muy pequeñas */
+        @media screen and (max-width: 480px) {
+            h1 {
+                font-size: 1.5em !important;
+            }
+            
+            h2 {
+                font-size: 1.2em !important;
+            }
+            
+            .nav-bar a {
+                font-size: 0.75em !important;
+                padding: 6px 10px !important;
+            }
+            
+            .thought-bubble p {
+                font-size: 0.85em !important;
+            }
+            
+            .carousel-slide img {
+                max-height: 250px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-bar">
+        <a href="index.html">🏠 Inicio</a>
+        <a href="catalogo.html">📖 Catálogo</a>
+        <a href="pedidos.html">🛒 Pedidos</a>
+        <a href="galeria.html">🖼️ Galería</a>
+    </nav>
+    <h1>Bakery dulce y rico</h1>
+    <h2>¡Bienvenidos!</h2>
+    <section class="hero-section">
+        <p>En nuestra repostería, cada pastel es una obra maestra creada con amor y los mejores ingredientes. Desde tartas clásicas hasta creaciones personalizadas, ofrecemos una variedad de opciones para satisfacer todos los gustos y ocasiones</p>
+    </section>
+    <div class="content-container">
+        <div class="chef-section">
+            <img src="imagenes/foto_repostera1.png" alt="Chef de repostería" class="chef-image">
+            
+            <div class="thought-bubble">
+                <p id="thought-message">¡Bienvenidos a mi mundo dulce!
+                    Cada pastel lleva un pedacito de mi corazón. 
+                Hornear no es solo mi trabajo, ¡es mi pasión! 
+                Endulzar tu día es mi mayor alegría 💕🍰</p>
+            </div>
+        </div>
+        
+        
+    </div>
+    
+    <!-- Carrusel de Imágenes -->
+    <section class="image-carousel">
+        <h2>Nuestras Delicias</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev" onclick="moveSlide(-1)">❮</button>
+            
+            <div class="carousel-slider">
+                <div class="carousel-slide active">
+                    <img src="imagenes/caja_cupcakes.jpg" alt="Caja de Cupcakes">
+                    <div class="slide-caption">Caja de Cupcakes</div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="imagenes/foto_5.jpg" alt="Cupcakes navideños">
+                    <div class="slide-caption">Cupcakes navideños</div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="imagenes/foto_7.jpg" alt="Choco-oreo halloween">
+                    <div class="slide-caption">Choco-oreo halloween</div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="imagenes/foto_8.jpg" alt="Aldeas navideñas cakepop">
+                    <div class="slide-caption">Aldeas navideñas cakepop</div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="imagenes/torta_lila.jpg" alt="Torta dia del amor y la amistad">
+                    <div class="slide-caption">Torta dia del amor y la amistad</div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="imagenes/foto_bakery.png" alt="Tortas de cumpleaños">
+                    <div class="slide-caption">Tortas de cumpleaños</div>
+                </div>
+            </div>
+            
+            <button class="carousel-btn next" onclick="moveSlide(1)">❯</button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+    </section>
+    
+    
+    
+    <script>
+        // Array de mensajes para la nube de pensamiento
+        const thoughtMessages = [
+            "¡Bienvenidos a mi mundo dulce! 🌟\nCada pastel lleva un pedacito de mi corazón.\nHornear no es solo mi trabajo, ¡es mi pasión!\nEndulzar tu día es mi mayor alegría 💕🍰",
+            
+            "La repostería es arte comestible 🎨🧁\nCon harina, azúcar y amor,\ncreamos momentos inolvidables.\n¡Cada celebración merece un dulce especial! ✨",
+            
+            "Cada día es una nueva creación 🌅🍪\nDesde el amanecer trabajamos con pasión,\npreparando delicias frescas\nque alegrarán tu día especial 🌟💝",
+            
+            "Hornear es mi forma de abrazar 🤗\nCada cupcake, cada pastel,\nllevan mi dedicación y esmero.\n¡Gracias por confiar en nosotros! 🙏🎂",
+            
+            "Del horno a tu corazón ❤️🔥\nProductos frescos y artesanales,\nhechos cada día con dedicación.\n¡La frescura hace la diferencia! 🌸",
+            
+            "Tus sueños dulces, mi misión 🌈🍰\nDiseños personalizados que cuentan\ntu historia especial.\n¡Hagamos realidad tu torta ideal! ✨💫",
+            
+            "La magia está en los detalles 🎀✨\nCada decoración, cada flor de fondant,\nes creada con paciencia y amor.\n¡Excelencia en cada bocado! 🌺🧁",
+            
+            "Endulzando vidas desde el primer bocado 🍰💕\nNuestra pasión es verte sonreír\ncuando pruebas nuestras creaciones.\n¡Tu felicidad nos inspira! 😊✨"
+        ];
+        
+        let currentMessageIndex = 0;
+        
+        // Función para cambiar el mensaje de pensamiento
+        function changeThoughtMessage() {
+            const messageElement = document.getElementById('thought-message');
+            currentMessageIndex = (currentMessageIndex + 1) % thoughtMessages.length;
+            
+            // Aplicar efecto de fundido
+            messageElement.style.animation = 'none';
+            setTimeout(() => {
+                messageElement.textContent = thoughtMessages[currentMessageIndex];
+                messageElement.style.animation = 'fadeIn 1s ease-in-out';
+            }, 50);
+        }
+        
+        // Cambiar mensaje cada 6 segundos
+        setInterval(changeThoughtMessage, 6000);
+        
+        // Carrusel de imágenes
+        let slideIndex = 1;
+        showSlides(slideIndex);
+        
+        // Cambiar slide automáticamente cada 4 segundos
+        setInterval(function() {
+            moveSlide(1);
+        }, 4000);
+        
+        function moveSlide(n) {
+            showSlides(slideIndex += n);
+        }
+        
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+        
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("carousel-slide");
+            let dots = document.getElementsByClassName("dot");
+            
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            
+            for (i = 0; i < slides.length; i++) {
+                slides[i].classList.remove("active");
+            }
+            
+            for (i = 0; i < dots.length; i++) {
+                dots[i].classList.remove("active");
+            }
+            
+            slides[slideIndex-1].classList.add("active");
+            dots[slideIndex-1].classList.add("active");
+        }
+    </script>
+</body>
+</html>
